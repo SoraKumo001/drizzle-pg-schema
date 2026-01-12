@@ -1,0 +1,26 @@
+{
+  "name": "drizzle-pg-schema",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tsx src/index",
+    "docker": "docker compose -f docker/docker-compose.yml up -d",
+    "generate": "drizzle-kit generate",
+    "migrate": "tsx tools/migrate",
+    "seed": "tsx tools/seed",
+    "reset": "tsx tools/reset && pnpm run migrate"
+  },
+  "dependencies": {
+    "drizzle-orm": "1.0.0-beta.10-42c284e",
+    "pg": "8.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "25.0.6",
+    "dotenv": "17.2.3",
+    "drizzle-kit": "1.0.0-beta.10-42c284e",
+    "drizzle-seed": "1.0.0-beta.10-42c284e",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
